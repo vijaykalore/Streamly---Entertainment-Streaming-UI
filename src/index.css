@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base app styles */
+:root {
+  --bg: #0b0b0b;
+  --panel: #111316;
+  --muted: #9ca3af;
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  color: #e5e7eb;
+}
+
+/* Small helper styles used by the demo UI */
+a {
+  color: #8b5cf6;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Responsive container utility used in the app */
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
